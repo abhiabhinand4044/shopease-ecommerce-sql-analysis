@@ -1,0 +1,16 @@
+customer_id,first_name,last_name,email,city,signup_date
+1,Rahul,Sharma,rahul.sharma@gmail.com,Mumbai,2024-03-15
+2,Priya,Patel,priya.patel@yahoo.com,Delhi,2024-04-22
+3,Amit,Kumar,amit.kumar@gmail.com,Bangalore,2024-05-10
+4,Sneha,Reddy,sneha.reddy@hotmail.com,Hyderabad,2024-06-01
+5,Vikram,Singh,vikram.singh@gmail.com,Chennai,2024-06-18
+6,Ananya,Gupta,ananya.gupta@yahoo.com,Pune,2024-07-05
+7,Rohan,Mehta,rohan.mehta@gmail.com,Kolkata,2024-07-20
+8,Deepika,Nair,deepika.nair@hotmail.com,Kochi,2024-08-11
+9,Arjun,Joshi,arjun.joshi@gmail.com,Jaipur,2024-08-25
+10,Kavitha,Iyer,kavitha.iyer@yahoo.com,Mumbai,2024-09-03
+11,Mohammed,Ali,mohammed.ali@gmail.com,Delhi,2024-09-15
+12,Pooja,Verma,pooja.verma@hotmail.com,Bangalore,2024-10-02
+13,Sanjay,Rao,sanjay.rao@gmail.com,Hyderabad,2024-10-18
+14,Meera,Das,meera.das@yahoo.com,Chennai,2024-11-05
+15,Arun,Pillai,arun.pillai@gmail.com,Pune,2024-11-22

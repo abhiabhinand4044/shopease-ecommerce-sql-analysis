@@ -1,0 +1,21 @@
+product_id,product_name,category_id,price,stock_quantity
+1,Wireless Bluetooth Headphones,1,2499.00,120
+2,Smartphone Case (Leather),1,599.00,300
+3,USB-C Fast Charger,1,899.00,200
+4,Men's Cotton T-Shirt,2,499.00,500
+5,Women's Running Shoes,2,2999.00,150
+6,Kids Denim Jacket,2,1299.00,80
+7,Stainless Steel Water Bottle,3,399.00,400
+8,Non-Stick Frying Pan,3,749.00,180
+9,Cotton Bedsheet Set,3,1199.00,100
+10,Yoga Mat (6mm),4,699.00,250
+11,Cricket Bat (English Willow),4,3499.00,45
+12,Football (Size 5),4,999.00,160
+13,Python Programming Book,5,549.00,90
+14,SQL Complete Reference,5,449.00,110
+15,Data Science Handbook,5,799.00,70
+16,Building Blocks Set (200 pcs),6,1499.00,130
+17,Remote Control Car,6,1999.00,75
+18,Board Game Collection,6,899.00,200
+19,Laptop Stand (Aluminium),1,1799.00,95
+20,Wireless Mouse,1,349.00,350
